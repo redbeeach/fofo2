@@ -12,68 +12,39 @@ const metaItems = [
   { label: "Used Tools", tools: true },
 ];
 
-const briefs = [
-  {
-    title: "Overview",
-    subtitle: "의료 콘텐츠의 접근성과 운영 효율성을 함께 설계합니다.",
-    paragraphs: [
-      "힐링백반증은 백반증에 대한 전문적인 의학 정보를 제공하고, 환자들이 정보를 공유하며 소통할 수 있도록 구축한 의료 전문 커뮤니티입니다.",
-      "일반적인 게시판 형태에서 벗어나 의료 콘텐츠의 전문성과 가독성을 강조하면서도, 내부 운영자가 지속적으로 콘텐츠를 관리할 수 있는 환경을 목표로 했습니다.",
-      "그누보드5를 기반으로 PHP·MySQL을 활용한 맞춤형 기능을 개발하고, 콘텐츠 검색부터 의료진 프로필 연동, 치료병원 찾기까지 사용자 중심의 플랫폼으로 확장했습니다.",
-    ],
-  },
-  {
-    title: "Challenge",
-    subtitle: "CMS의 관리 편의성과 전문 콘텐츠 구조를 동시에 유지해야 했습니다.",
-    paragraphs: [
-      "일반적인 게시판의 구조를 벗어나면서도 CMS의 관리 편의성을 유지하는 것이 가장 큰 과제였습니다.",
-      "클라이언트는 전문 매거진처럼 구성된 콘텐츠 페이지를 원했지만, 동시에 내부 마케팅팀이 게시글과 의료진 정보를 직접 등록하고 수정할 수 있어야 했습니다.",
-      "하나의 게시글에 여러 의료진이 참여하는 공동 작성 구조와 본문 색인, 관련 콘텐츠 연결, SEO 최적화 등 기존 게시판에서 제공하지 않는 기능도 필요했습니다.",
-      "프로젝트 진행 중에는 약 700개 병원 데이터를 활용한 치료병원 찾기 기능이 추가되면서, 사용자 위치와 치료 장비 보유 여부에 따라 검색 결과를 제공하고 복잡한 필터 및 정렬 조건을 처리해야 하는 개발 과제가 발생했습니다.",
-    ],
-  },
-  {
-    title: "Our Approach",
-    subtitle: "요구사항을 구조로 바꾸고, 기능을 실제 운영 환경에 맞게 구현했습니다.",
-    paragraphs: [
-      "그누보드5의 기존 구조를 확장하고, PHP·MySQL과 JavaScript를 활용해 콘텐츠 관리 및 검색 기능을 맞춤형으로 개발했습니다.",
-      "게시글과 의료진 정보를 연결하는 데이터 처리 로직을 구현해 여러 의료진의 프로필이 하나의 콘텐츠에 표시되도록 구성했습니다. 또한 에디터에 제목 태그 설정과 글자 수 확인 기능을 추가하고, 본문 제목을 기반으로 자동 생성되는 색인(TOC), 태그 및 검색 기능을 개발해 콘텐츠 탐색 경험을 개선했습니다.",
-      "SEO를 고려해 게시글별 메타데이터와 오픈그래프 이미지를 동적으로 처리하고, 운영자가 별도의 코드 수정 없이 콘텐츠를 관리할 수 있도록 관리자 기능을 확장했습니다.",
-      "추가 요구사항이었던 치료병원 찾기는 카카오맵 API와 병원 DB를 연동해 구현했습니다. 현재 위치를 기준으로 병원을 탐색하고, 치료 장비별 필터와 검색 조건에 따른 정렬 로직을 적용했습니다. 지도 마커와 병원 리스트를 양방향으로 연결하고, 관리자 페이지에서도 병원 데이터를 직접 수정할 수 있도록 개선했습니다.",
-    ],
-  },
-];
+
 
 const developmentSolutions = [
   {
-    id: "01 / CMS CUSTOMIZATION",
-    title: "CONTENT & PROFILE INTEGRATION",
-    highlight: "게시판을 넘어선 의료 전문 콘텐츠 시스템",
+    id: "01",
+    title: "CUSTOM CMS ARCHITECTURE",
+    highlight: "전문 의료 콘텐츠에 최적화된 맞춤형 CMS",
     description:
-      "그누보드5의 게시판 구조를 확장해 의료진 프로필과 게시글을 연결하는 맞춤형 CMS를 개발했습니다.\n 하나의 게시글에 여러 의료진을 등록할 수 있도록 데이터 처리 로직을 구현하고, 운영자가 콘텐츠를 직접 관리할 수 있는 환경을 구축했습니다.",
-  },
-  {
-    id: "02 / CONTENT EDITOR & SEO",
-    title: "STRUCTURED CONTENT & SEO",
-    highlight: "에디터 커스터마이징부터 시맨틱 마크업 및 콘텐츠 탐색 자동화까지",
-    description:
-      "기존 그누보드 SmartEditor2를 커스터마이징하여 별도의 HTML 지식 없이도 구조화된 콘텐츠를 작성할 수 있는 환경을 구축했습니다.\n 본문·대제목·중간제목 퀵버튼을 개발해 클릭 한 번으로 사전에 정의된 스타일과 P·H2·H3 태그가 적용되도록 구현했으며, \n50,000자 기준의 실시간 글자 수 카운팅 기능을 추가했습니다.\n 또한 태그 분류, 추천 게시글 연동, 게시글별 메타데이터 및 OG 이미지 설정 기능을 통해 콘텐츠 작성부터 발행, 검색 최적화까지 \n운영자가 직접 관리할 수 있도록 확장했습니다.",
+      "그누보드5의 기존 게시판 구조를 확장하여 게시글과 의료진 프로필을 연결하는 맞춤형 CMS를 개발했습니다. \n하나의 게시글에 저자, 공동 저자, 의학 검토자를 등록할 수 있도록 데이터 처리 로직을 구현하고, \n 의료진별 참여 콘텐츠가 프로필 페이지에 연동되도록 구성했습니다.\n 내부 운영자가 개발자의 개입 없이 게시글과 의료진 정보를 직접 등록·수정할 수 있도록 관리자 기능을 확장했습니다.",
 
   },
   {
-    id: "03 / MEMBERSHIP & SUBSCRIPTION",
-    title: "SEAMLESS AUTHENTICATION & SUBSCRIPTION",
+    id: "02",
+    title: "STRUCTURED CONTENT & SEO",
+    highlight: "에디터 커스터마이징부터 시맨틱 마크업 및 콘텐츠 탐색 자동화까지",
+    description:
+      "기존 SmartEditor2를 커스터마이징하여 본문·대제목·중간제목 퀵버튼을 개발했습니다.\n 클릭 한 번으로 사전에 정의된 스타일과 P·H2·H3 태그가 적용되도록 구현하고, 실시간 글자 수 카운팅 기능을 추가했습니다.\n\nH2 태그를 기반으로 상세페이지의 색인(TOC)이 자동 생성되며, 색인 클릭 시 해당 본문으로 이동하는 스크롤 인터랙션을 구현했습니다.\n\n또한 태그 분류, 추천 게시글 연동, 게시글별 메타데이터 및 OG 이미지 설정 기능을 통해 운영자가 콘텐츠 작성부터 검색 최적화까지 \n직접 관리할 수 있도록 확장했습니다.",
+
+  },
+  {
+    id: "03",
+    title: "MEMBERSHIP & SUBSCRIPTION",
     highlight: "간편한 회원가입부터 지속적인 콘텐츠 구독까지",
     description:
       "그누보드 기본 이메일 로그인과 네이버·구글 소셜 로그인을 연동하고, 기존 소셜 회원가입 과정에서 발생하는\n 이메일 및 닉네임 재입력 절차를 제거했습니다. \n소셜 인증 및 약관 동의만으로 회원 정보가 DB에 자동 저장되도록 가입 로직을 개선했으며, \n구독 신청 및 수신 동의 관리 기능을 구축해 지속적인 콘텐츠 구독이 가능한 환경을 구현했습니다.",
 
   },
   {
-    id: "04 / MAP API INTEGRATION",
-    title: "LOCATION-BASED HOSPITAL FINDER",
-    highlight: "위치와 치료 조건을 결합한 병원 검색",
+    id: "04",
+    title: "LOCATION-BASED HOSPITAL DISCOVERY",
+    highlight: "약 700개의 병원 데이터를 활용한 위치 기반 검색 시스템",
     description:
-      "카카오맵 API와 병원 DB를 연동해 위치 기반 치료병원 검색 시스템을 개발했습니다. \n 엑시머·팔라스·자외선 치료기 및 수술 가능 여부에 따른 필터링과 정렬 로직을 구현하고, 지도 마커와 병원 리스트를 연동해 탐색 편의성을 높였습니다. \n\n 병원명, 주소, 치료 장비, 연락처 등 다양한 데이터를 내부에서 직접 관리할 수 있도록 관리자 기능을 개발했습니다. \n필터별 데이터 조회와 수정 기능을 제공해 운영자가 개발자 도움 없이 병원 정보를 유지보수할 수 있는 환경을 구축했습니다.",
+      "프로젝트 진행 중 추가된 치료병원 찾기 요구사항에 대응하여 카카오맵 API와 병원 DB를 연동한 맞춤형 검색 시스템을 개발했습니다.\n\n사용자의 현재 위치를 기반으로 거리순 정렬을 구현하고, 병원명·지역명 검색 및 치료 장비별 필터를 적용했습니다. \n지도 확대·축소에 따른 마커 클러스터링과 지도 마커·병원 리스트 간 양방향 인터랙션을 구현했습니다.\n\n관리자 페이지에서도 병원 정보와 치료 장비 데이터를 직접 등록하고 수정할 수 있도록 구축하여 검색 기능뿐만 아니라 \n지속적인 데이터 관리 환경까지 고려했습니다.",
   },
 ];
 
@@ -259,28 +230,25 @@ export default function BrandCommunityProject({ project, nextProject, totalProje
 
         <section className="ax-case-statement ax-case-container">
           <div className="ax-case-statement-title">
-            <i></i>
+            
             <Copy animateOnScroll={true}>
               <h2>
-                전문 의료 콘텐츠의 접근성과 운영 효율성을 함께 고려하여, 
+                전문 의료 콘텐츠와 커뮤니티를 하나의 플랫폼으로.
                 <br />
-                콘텐츠 관리부터 위치 기반 치료병원 검색까지 구현한 의료 전문 커뮤니티 프로젝트입니다.
+                기존 CMS의 한계를 넘어 사용자 경험과 운영 효율성을 함께 설계한 프로젝트입니다.
               </h2>
             </Copy>
           </div>
 
           <div className="ax-case-brief-grid">
-            {briefs.map((brief) => (
-              <article key={brief.title}>
-                <Copy animateOnScroll={true}>
-                  <h3>{brief.title}</h3>
-                  <h4>{brief.subtitle}</h4>
-                  {brief.paragraphs.map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
-                  ))}
-                </Copy>
+
+              <article>
+                  <h3>PROJECT OVERVIEW</h3>
+                  <p>클라이언트의 요구사항을 실제 운영 가능한 플랫폼으로 구현하고,<br />
+                    전문 의료 콘텐츠의 신뢰성과 가독성, 내부 운영자의 관리 편의성을 함께 고려한 커뮤니티 프로젝트입니다.<br /> 그누보드5의 기본 구조를 확장하고 클라이언트 요구에 맞게 맞춤형 CMS, 콘텐츠 검색 최적화, 소셜 로그인 및 구독, 위치 기반 치료병원 검색 시스템을 구현했습니다.</p>
+
               </article>
-            ))}
+
           </div>
         </section>
 
@@ -355,7 +323,7 @@ export default function BrandCommunityProject({ project, nextProject, totalProje
         </section>
 
         {nextProject && (
-          <a className="next-project" href={nextProject.route}>
+          <div className="next-project">
             <Copy animateOnScroll={true}>
               <p style={{ marginBottom: "1rem" }}>
                 {nextProject.index} - {totalProjects}
@@ -363,16 +331,16 @@ export default function BrandCommunityProject({ project, nextProject, totalProje
               <h2>Next</h2>
             </Copy>
 
-            <div className="next-project-img">
+            <a className="next-project-img" href={nextProject.route}>
               <div className="next-project-img-wrapper">
                 <img src={nextProject.bannerImage} alt={nextProject.name} />
               </div>
-            </div>
+            </a>
 
             <Copy animateOnScroll={true}>
               <h3>{nextProject.name}</h3>
             </Copy>
-          </a>
+          </div>
         )}
       </main>
 

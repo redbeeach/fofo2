@@ -1161,8 +1161,9 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
   }
 
   .project-page .next-project-img {
-    width: 75%;
+    width: 100%;height:auto;
   }
+  .project-page .next-project-img-wrapper{position: unset;}
 
   .project-page .project-img {
     height: 65svh;
@@ -1484,6 +1485,14 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
   min-height: 420px;
 }
 
+@media (max-width: 980px) {
+  .brand-community-page .brand-community-solution-copy {
+    position: static;
+    top: auto;
+    align-self: auto;
+  }
+}
+
 @media (max-width: 700px) {
   .brand-community-page .brand-community-solution-visual-gallery {
     grid-template-columns: 1fr;
@@ -1713,14 +1722,6 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
   font-weight: 600;
   line-height: 1.16;
   text-transform: uppercase;
-}
-
-.ax-case-brief-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 4rem;
-  padding-top: 4rem;
-  border-top: 1px solid var(--ax-case-line);
 }
 
 .ax-case-brief-grid h3 {
@@ -2184,6 +2185,10 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
     position: relative;
     top: 0;
   }
+
+  .brand-community-page .brand-community-solution-item {
+    grid-template-columns: 1fr;gap:1rem;
+  }
 }
 
 .ax-case-problem-grid {
@@ -2420,13 +2425,10 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
 }
 
 @media (max-width: 1024px) {
-  .ax-case-container {
-    width: min(100% - 3rem, 1720px);
-  }
+
 
   .ax-case-meta-grid,
   .ax-case-meta-grid.br-grid,
-  .ax-case-brief-grid,
   .ax-case-section,
   .ax-case-capabilities-head,
   .ax-case-capability-grid {
@@ -2452,10 +2454,12 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
 }
 
 @media (max-width: 767px) {
-  .ax-case-container {
+  .ax-case-container,.brand-community-page .brand-community-case-container {
     width: min(100% - 2rem, 1720px);
   }
-
+  .brand-community-page .brand-community-solution-layout{gap:5rem;}
+  .brand-community-page .brand-community-solution-visual-frame.primary img,
+  .brand-community-page .brand-community-solution-visual-frame.primary{min-height:auto;}
   .ax-case-browser-top,
   .ax-case-browser-foot {
     align-items: flex-start;
@@ -2485,8 +2489,7 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
   }
 
   .ax-case-meta-grid,
-  .ax-case-meta-grid.br-grid
-  .ax-case-brief-grid,
+  .ax-case-meta-grid.br-grid,
   .ax-case-section,
   .ax-case-card-grid,
   .ax-case-problem-grid,
