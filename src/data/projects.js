@@ -125,7 +125,7 @@ export const projects = [
     form: "Community Website",
     medium: "Brand UI and Interaction",
     studio: "FOFO",
-    liveUrl: "/work/brand-community",
+    liveUrl: "http://healingvitiligo.org/",
     manualUrl: "/work/brand-community",
     adminUrl: "/work/brand-community",
     bannerImage: "/project/sample-project-2.jpg",

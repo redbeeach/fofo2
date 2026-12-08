@@ -44,6 +44,39 @@ const briefs = [
   },
 ];
 
+const developmentSolutions = [
+  {
+    id: "01 / CMS CUSTOMIZATION",
+    title: "CONTENT & PROFILE INTEGRATION",
+    highlight: "게시판을 넘어선 의료 전문 콘텐츠 시스템",
+    description:
+      "그누보드5의 게시판 구조를 확장해 의료진 프로필과 게시글을 연결하는 맞춤형 CMS를 개발했습니다.\n 하나의 게시글에 여러 의료진을 등록할 수 있도록 데이터 처리 로직을 구현하고, 운영자가 콘텐츠를 직접 관리할 수 있는 환경을 구축했습니다.",
+  },
+  {
+    id: "02 / CONTENT EDITOR & SEO",
+    title: "STRUCTURED CONTENT & SEO",
+    highlight: "에디터 커스터마이징부터 시맨틱 마크업 및 콘텐츠 탐색 자동화까지",
+    description:
+      "기존 그누보드 SmartEditor2를 커스터마이징하여 별도의 HTML 지식 없이도 구조화된 콘텐츠를 작성할 수 있는 환경을 구축했습니다.\n 본문·대제목·중간제목 퀵버튼을 개발해 클릭 한 번으로 사전에 정의된 스타일과 P·H2·H3 태그가 적용되도록 구현했으며, \n50,000자 기준의 실시간 글자 수 카운팅 기능을 추가했습니다.\n 또한 태그 분류, 추천 게시글 연동, 게시글별 메타데이터 및 OG 이미지 설정 기능을 통해 콘텐츠 작성부터 발행, 검색 최적화까지 \n운영자가 직접 관리할 수 있도록 확장했습니다.",
+
+  },
+  {
+    id: "03 / MEMBERSHIP & SUBSCRIPTION",
+    title: "SEAMLESS AUTHENTICATION & SUBSCRIPTION",
+    highlight: "간편한 회원가입부터 지속적인 콘텐츠 구독까지",
+    description:
+      "그누보드 기본 이메일 로그인과 네이버·구글 소셜 로그인을 연동하고, 기존 소셜 회원가입 과정에서 발생하는\n 이메일 및 닉네임 재입력 절차를 제거했습니다. \n소셜 인증 및 약관 동의만으로 회원 정보가 DB에 자동 저장되도록 가입 로직을 개선했으며, \n구독 신청 및 수신 동의 관리 기능을 구축해 지속적인 콘텐츠 구독이 가능한 환경을 구현했습니다.",
+
+  },
+  {
+    id: "04 / MAP API INTEGRATION",
+    title: "LOCATION-BASED HOSPITAL FINDER",
+    highlight: "위치와 치료 조건을 결합한 병원 검색",
+    description:
+      "카카오맵 API와 병원 DB를 연동해 위치 기반 치료병원 검색 시스템을 개발했습니다. \n 엑시머·팔라스·자외선 치료기 및 수술 가능 여부에 따른 필터링과 정렬 로직을 구현하고, 지도 마커와 병원 리스트를 연동해 탐색 편의성을 높였습니다. \n\n 병원명, 주소, 치료 장비, 연락처 등 다양한 데이터를 내부에서 직접 관리할 수 있도록 관리자 기능을 개발했습니다. \n필터별 데이터 조회와 수정 기능을 제공해 운영자가 개발자 도움 없이 병원 정보를 유지보수할 수 있는 환경을 구축했습니다.",
+  },
+];
+
 const workflow = [
   {
     eyebrow: "01 / Interpretation",
@@ -72,99 +105,6 @@ const workflow = [
     description:
       "카카오맵 API와 병원 DB를 연동해 위치 기반 검색, 필터, 정렬, 마커 연결까지 구현해 실사용성 높은 의료 정보 탐색을 제공했습니다.",
     note: "TECH: Kakao Maps API + PHP + MySQL",
-  },
-];
-
-const metrics = [
-  {
-    title: "01. Requirement interpretation",
-    note: "Problem understanding",
-    tone: "neutral",
-    points: [
-      "전문 의료 콘텐츠와 운영 편의성의 균형 설계",
-      "기존 게시판 구조의 한계를 해결하는 문제 정의",
-      "사용자 경험과 관리자 운영 흐름을 함께 고려",
-    ],
-  },
-  {
-    title: "02. CMS architecture",
-    note: "Content system design",
-    tone: "sky",
-    points: [
-      "게시글 · 의료진 · 관련 콘텐츠 연결 구조",
-      "운영자가 직접 관리 가능한 콘텐츠 모델 설계",
-      "전문 매거진형 UI와 CMS 운영 편의성 조화",
-    ],
-  },
-  {
-    title: "03. Search and discoverability",
-    note: "Technology implementation",
-    tone: "emerald",
-    points: [
-      "TOC, 태그, 검색, 메타데이터 자동화 구현",
-      "SEO 및 콘텐츠 탐색 경험 개선",
-      "검색 조건에 따른 정보 접근성 향상",
-    ],
-  },
-  {
-    title: "04. Service expansion",
-    note: "Map-based utility",
-    tone: "indigo",
-    points: [
-      "위치 기반 병원 검색 기능 설계",
-      "카카오맵 API 연동과 필터 정렬 로직 구현",
-      "관리자 페이지에서 데이터 수정 및 운영 대응 강화",
-    ],
-  },
-];
-
-const capabilities = [
-  {
-    eyebrow: "Requirement mapping",
-    tone: "indigo",
-    title: "문제 해석과 구조 설계",
-    description:
-      "단순한 게시판 기능이 아니라, 전문 의료 콘텐츠와 운영 효율성을 동시에 만족해야 하는 문제를 정의하고 구조적으로 재설계했습니다.",
-    code: "Requirement → CMS → UX",
-  },
-  {
-    eyebrow: "Technical execution",
-    tone: "sky",
-    title: "실제 기능 구현",
-    description:
-      "게시글, 의료진, 검색, 메타데이터, 지도 연동까지 PHP·MySQL·JavaScript 기반으로 직접 구현하며 운영 가능한 기능으로 연결했습니다.",
-    code: "PHP / MySQL / Kakao Maps API",
-  },
-  {
-    eyebrow: "Service value",
-    tone: "emerald",
-    title: "사용자와 운영자의 가치 동시에 확보",
-    description:
-      "콘텐츠 탐색의 편의성과 관리자 운영 편의성을 함께 개선해 의료 커뮤니티가 실제로 기능하도록 만드는 데 초점을 맞췄습니다.",
-    code: "User value / admin efficiency",
-  },
-];
-
-const highlights = [
-  {
-    title: "Requirement-Driven CMS Customization",
-    description:
-      "전문 의료 콘텐츠를 게시판형 구조로 무리 없이 재구성하면서, 운영자가 직접 관리할 수 있는 CMS 환경을 유지하도록 설계했습니다.",
-  },
-  {
-    title: "Content Discovery and SEO Structure",
-    description:
-      "게시글 구조, 태그, 검색, 메타데이터를 연결해 의료 정보를 더 빠르게 찾고 가독성 있게 전달할 수 있는 구조로 개선했습니다.",
-  },
-  {
-    title: "Location-Based Medical Utility",
-    description:
-      "병원 정보를 지도와 검색 결과를 연결하는 사용자 흐름을 구축해, 단순한 정보 제공을 넘어 실제 의사결정을 돕는 기능으로 확장했습니다.",
-  },
-  {
-    title: "Operational Readiness",
-    description:
-      "관리자 페이지에서 병원 데이터와 콘텐츠를 직접 수정할 수 있도록 구성해 실서비스 운영에 필요한 유지보수성을 확보했습니다.",
   },
 ];
 
@@ -223,6 +163,41 @@ function SectionHeading({ index, label, title, description }) {
 }
 
 
+const SolutionImage = ({ src, alt, title, fullWidth, loading = "lazy" }) => (
+  <figure className={`brand-community-solution-figure${fullWidth ? " primary" : ""}`}>
+    <div className={`brand-community-solution-visual-frame${fullWidth ? " primary" : ""}`}>
+      <img src={src} alt={alt} loading={loading} />
+    </div>
+    {title && <figcaption>{title}</figcaption>}
+  </figure>
+);
+
+const SolutionSection = ({ item, children }) => (
+  <article className="brand-community-solution-item">
+    <div className="brand-community-solution-copy">
+      <Copy animateOnScroll={true}>
+        <span className="brand-community-solution-kicker">{item.id}</span>
+        <h3>{item.title}</h3>
+        <strong>{item.highlight}</strong>
+        <p className="brand-community-solution-description">
+          {item.description.split("\n").map((line, index) => (
+            <span key={`${item.id}-description-line-${index}`}>
+              {line}
+              {index < item.description.split("\n").length - 1 && <br />}
+            </span>
+          ))}
+        </p>
+
+      </Copy>
+    </div>
+    <div className="brand-community-solution-visual">
+      <div className="brand-community-solution-visual-gallery">
+        {children}
+      </div>
+    </div>
+  </article>
+);
+
 export default function BrandCommunityProject({ project, nextProject, totalProjects }) {
   return (
     <div className="project-page ax-case-page brand-community-page">
@@ -243,9 +218,6 @@ export default function BrandCommunityProject({ project, nextProject, totalProje
             <div className="ax-case-hero-actions">
               <a href={project.liveUrl} target="_blank" rel="noreferrer">
                 Live Service ↗
-              </a>
-              <a href={project.adminUrl} target="_blank" rel="noreferrer">
-                Community Overview ↗
               </a>
             </div>
           </div>
@@ -312,151 +284,73 @@ export default function BrandCommunityProject({ project, nextProject, totalProje
           </div>
         </section>
 
-        <section className="ax-case-showcase ax-case-container">
-          <div className="ax-case-browser">
-            <div className="ax-case-browser-top">
-              <div className="ax-case-traffic" aria-hidden="true">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div className="ax-case-url">
-                <span>https://brand-community.example</span>
-                <strong>Brand Experience</strong>
-              </div>
-              <div className="ax-case-sync">
-                <span></span>
-                Community Ready
-              </div>
-            </div>
 
-            <div className="ax-case-screen">
-              <img
-                src={project.galleryImages?.[0] || project.bannerImage}
-                alt="Brand Community preview"
+        <section className="brand-community-case-section brand-community-case-container">
+          <div className="brand-community-solution-layout">
+            <SolutionSection item={developmentSolutions[0]}>
+              <SolutionImage
+                src="/project/brand-community_img01.webp"
+                alt={`${developmentSolutions[0].title} preview 1`}
+                fullWidth
                 loading="eager"
               />
-            </div>
+              <SolutionImage
+                src="/project/brand-community_img02.webp"
+                alt={`${developmentSolutions[0].title} preview 2`}
+              />
+              <SolutionImage
+                src="/project/brand-community_img03.webp"
+                alt={`${developmentSolutions[0].title} preview 3`}
+              />
+              <SolutionImage
+                src="/project/brand-community_img04.webp"
+                alt={`${developmentSolutions[0].title} preview 4`}
+              />
+            </SolutionSection>
 
-            <div className="ax-case-browser-foot">
-              <p>Target: Brand community and member engagement</p>
-              <p>Resolution: 1920 x 1080 (Responsive Layout)</p>
-            </div>
-          </div>
 
-        </section>
+            {/*22*/}
+            <SolutionSection item={developmentSolutions[1]}>
+              <SolutionImage
+                src="/project/brand-community_img06_1.webp"
+                alt={`${developmentSolutions[1].title} preview 1`}
+                title="관리자페이지 화면"
+                fullWidth
+              />
+              <SolutionImage
+                src="/project/brand-community_img06_2.webp"
+                alt={`${developmentSolutions[1].title} preview 2`}
+                title="SEO 화면"
+                fullWidth
+              />
+            </SolutionSection>
 
-        <section className="ax-case-section ax-case-container">
-          <SectionHeading index="01" label="Overview & Challenge" title="The Brand Community Shift" />
-          <div className="ax-case-content">
-            <Copy animateOnScroll={true}>
-              <p className="ax-case-lead">
-                의료 정보는 단순히 많이 보여주는 것보다, <strong>어떤 정보를 누구에게 어떻게 전달할 것인지</strong>가 중요합니다.
-                커뮤니티 플랫폼은 전문성, 신뢰, 운영 편의성을 함께 담아야 하며, 이 문제를 구조적으로 풀어내는 것이 핵심이었습니다.
-              </p>
-            </Copy>
+            <SolutionSection item={developmentSolutions[2]}>
+              <SolutionImage
+                src="/project/brand-community_img08.webp"
+                alt={`${developmentSolutions[2].title} preview 1`}
+                title="SNS 로그인 화면"
+              />
+              <SolutionImage
+                src="/project/brand-community_img08_1.webp"
+                alt={`${developmentSolutions[2].title} preview 2`}
+              />
+            </SolutionSection>
 
-            <div className="ax-case-problem-grid">
-              <article>
-                <Copy animateOnScroll={true}>
-                  <span className="is-rose">The Problem</span>
-                  <h3>CMS 구조와 콘텐츠 전문성이 충돌함</h3>
-                  <p>
-                    일반적인 게시판은 관리 편의성은 좋지만 전문 의료 콘텐츠를 효과적으로 전달하기에는 구조적으로 부족했습니다.
-                    동시에 브랜드와 운영팀은 콘텐츠를 직접 관리해야 했기 때문에, 단순한 템플릿 중심의 구현으로는 한계가 있었습니다.
-                  </p>
-                </Copy>
-              </article>
-              <article>
-                <Copy animateOnScroll={true}>
-                  <span className="is-emerald">The Objective</span>
-                  <h3>정보 전달과 운영성을 동시에 개선</h3>
-                  <p>
-                    의료 콘텐츠를 매거진처럼 읽기 쉽게 구성하면서도, 운영자가 게시글과 의료진 정보를 자유롭게 관리할 수 있는 구조를 설계했습니다.
-                    사용자와 관리자 모두에게 실용적인 가치를 제공하는 것이 목표였습니다.
-                  </p>
-                </Copy>
-              </article>
-            </div>
-          </div>
-        </section>
+            <SolutionSection item={developmentSolutions[3]}>
+              <SolutionImage
+                src="/project/brand-community_img09.webp"
+                alt={`${developmentSolutions[3].title} preview 1`}
+                fullWidth
+              />
+              <SolutionImage
+                src="/project/brand-community_img09_1.webp"
+                alt={`${developmentSolutions[3].title} preview 2`}
+                fullWidth
+                title="지도 관리자페이지 화면"
+              />
+            </SolutionSection>
 
-        <section className="ax-case-section ax-case-container">
-          <SectionHeading index="02" label="Process Architecture" title="Technical Problem Solving" />
-          <div className="ax-case-card-grid">
-            {workflow.map((item) => (
-              <article className="ax-case-card" key={item.eyebrow}>
-                <Copy animateOnScroll={true}>
-                  <span>{item.eyebrow}</span>
-                  <h3>{item.title}</h3>
-                  <p>{item.description}</p>
-                  <small>{item.note}</small>
-                </Copy>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="ax-case-section ax-case-container">
-          <SectionHeading
-            index="03"
-            label="Experience Diagnostics"
-            title="The Community System"
-            description="브랜드와 커뮤니티 경험을 함께 강화하기 위해, 참여 흐름과 정보 전달력을 기준으로 설계의 우선순위를 정리했습니다."
-          />
-          <div className="ax-case-metric-list">
-            {metrics.map((metric) => (
-              <article className="ax-case-metric" key={metric.title}>
-                <div>
-                  <Copy animateOnScroll={true}>
-                    <h3>{metric.title}</h3>
-                    <span className={`is-${metric.tone}`}>{metric.note}</span>
-                  </Copy>
-                </div>
-                <ul>
-                  {metric.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="ax-case-capabilities ax-case-container">
-          <div className="ax-case-capabilities-head">
-            <SectionHeading index="04" label="Advanced Capabilities" title="Technical Value Creation" />
-            <Copy animateOnScroll={true}>
-              <p>
-                전문 의료 서비스의 성격상 단순한 시각적 구현이 아니라, 실제 운영을 지원하는 기술적 구조가 중요했습니다.
-              </p>
-            </Copy>
-          </div>
-          <div className="ax-case-capability-grid">
-            {capabilities.map((capability) => (
-              <article className="ax-case-card ax-case-capability" key={capability.title}>
-                <Copy animateOnScroll={true}>
-                  <span className={`is-${capability.tone}`}>{capability.eyebrow}</span>
-                  <h3>{capability.title}</h3>
-                  <p>{capability.description}</p>
-                  <code>{capability.code}</code>
-                </Copy>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="ax-case-section ax-case-container">
-          <SectionHeading index="05" label="Design Highlights" title="Operational and Service Impact" />
-          <div className="ax-case-highlight-grid">
-            {highlights.map((highlight) => (
-              <article key={highlight.title}>
-                <Copy animateOnScroll={true}>
-                  <h3>{highlight.title}</h3>
-                  <p>{highlight.description}</p>
-                </Copy>
-              </article>
-            ))}
           </div>
         </section>
 
