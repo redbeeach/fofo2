@@ -1429,6 +1429,16 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
   white-space: pre-line;
 }
 
+.brand-community-page .forward-image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.brand-community-page .forward-image-grid .brand-community-solution-figure {
+  min-width: 0;
+}
+
 .brand-community-page .brand-community-solution-visual {
   display: flex;
   justify-content: center;
@@ -1494,6 +1504,10 @@ body:has(.forward-editorial-page)::-webkit-scrollbar {
 }
 
 @media (max-width: 700px) {
+  .brand-community-page .forward-image-grid {
+    grid-template-columns: 1fr;
+  }
+
   .brand-community-page .brand-community-solution-visual-gallery {
     grid-template-columns: 1fr;
   }

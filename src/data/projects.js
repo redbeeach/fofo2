@@ -154,7 +154,7 @@ export const projects = [
     service: "Design & Development",
     year: "2025",
     workVariant: "variant-2",
-    template: "forward",
+    template: "forwardBrandCommunity",
     workImages: ["/pr_img02.webp", "/forward_imge1.webp", "/work/work_3_3.jpg"],
     kicker: "Commerce Interface",
     title: "Forward dermatology",

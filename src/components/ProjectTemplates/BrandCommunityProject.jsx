@@ -176,10 +176,6 @@ export default function BrandCommunityProject({ project, nextProject, totalProje
         <section className="ax-case-hero ax-case-container">
           <div className="ax-case-title-block">
             <Copy animateOnScroll={false} delay={0.4}>
-              <p>
-                <span></span>
-                GB5 & Community Experience
-              </p>
               <h1>
                 Healing
                 <br />

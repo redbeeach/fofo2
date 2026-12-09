@@ -4,12 +4,14 @@ import AxSeoManagerProject from "@/components/ProjectTemplates/AxSeoManagerProje
 import BrandCommunityProject from "@/components/ProjectTemplates/BrandCommunityProject";
 import DefaultProject from "@/components/ProjectTemplates/DefaultProject";
 import ForwardProject from "@/components/ProjectTemplates/ForwardProject";
+import ForwardBrandCommunityProject from "@/components/ProjectTemplates/ForwardBrandCommunityProject";
 import { getNextProject, getProjectBySlug, projects } from "@/data/projects";
 
 const projectTemplates = {
   axSeoManager: AxSeoManagerProject,
   brandCommunity: BrandCommunityProject,
   forward: ForwardProject,
+  forwardBrandCommunity: ForwardBrandCommunityProject,
   default: DefaultProject,
 };
 
